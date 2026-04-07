@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- 🎥 Background -->
+<video autoplay muted loop id="bgVideo">
+    <source src="{{ url_for('static', filename='videos/video.mp4') }}">
+</video>
+
+<div class="overlay"></div>
+
+<!-- 💬 INTRO -->
+<div id="intro" class="centerBox">
+    <h2>Hey!! I made something for you 🥺💖</h2>
+    <p>Do you want to see? 😚</p>
+    <button onclick="showTeddy()">Yes 💖</button>
+    <button onclick="alert('No option not allowed 😏')">No 😝</button>
+</div>
+
+<!-- 🧸 TEDDY -->
+<div id="teddyBox" class="centerBox hidden">
+    <video id="missVideo" width="250" autoplay loop>
+        <source src="{{ url_for('static', filename='videos/miss.mp4') }}" type="video/mp4">
+    </video>
+    <p>
+        Happy Birthday bby 🎂💖<br>
+        u r my fav notification 📱💕<br>
+        stay cute, stay happy and stay mine ❤️
+    </p>
+    <button onclick="openLetter()">Next 💌</button>
+</div>
+
+<!-- 💌 LOVE LETTER -->
+<div id="popup">
+
+<div class="page" id="page1">
+<p>
+It’s been 2 years… and somehow, it still feels like the most beautiful beginning of my life 💖  
+From the moment we came into each other’s lives, everything just started feeling right.  
+
+Even though we’ve always been miles apart, it never really felt like distance could change anything between us.  
+We grew together, understood each other in ways no one else ever could, and created something so real and so rare ❤️  
+
+They say long distance is hard… but with you, it never felt like a burden.  
+Because no matter how far you are, I always feel you close to my heart 💕  
+</p>
+<button onclick="nextPage(2)">Next ➡️</button>
+</div>
+
+<div class="page" id="page2">
+<p>
+What makes us special is not just our love… but the way we understand each other so deeply 💖  
+We’ve seen each other in every mood, every phase, every situation — and still chose to stay, to love, and to grow together ❤️  
+
+The way you come all the way just to meet me… it means more than I can ever explain 🥺  
+Those moments, those meetings, those little times we get together — they are my most precious memories 💕  
+
+We may live in different states, different cities…  
+but our hearts have always lived together in the same place ❤️✨  
+ </p>
+<button onclick="nextPage(3)">Next ➡️</button>
+</div>
+
+<div class="page" id="page3">
+<p>
+With you, life feels complete… peaceful… and so beautiful 💖  
+You are not just my boyfriend, you are my safe place, my happiness, my everything ❤️  
+
+No matter how far we are today, I know this love will only grow stronger with time 💕  
+Because what we have is real… pure… and unbreakable ✨  
+
+On your special day, I just want you to know…  
+I am so lucky to have you in my life, and I will always choose you, every single day ❤️  
+
+Happy Birthday my love… I love you more than anything in this world 💖🎂✨  
+</p>
+<button onclick="showCamera()">Next 🎥</button>
+</div>
+
+</div>
+
+<!-- 📸 CAMERA BUTTON -->
+<button id="cameraBtn" onclick="playVideo()">📸 Click Here</button>
+
+<!-- 🎁 GIFT -->
+<div id="giftBox" class="centerBox hidden">
+    <h2>🎁 Surprise for you 💖</h2>
+    <p>Sending you a big virtual hug 🤗💞</p>
+
+    <video id="hugVideo" width="250" autoplay loop>
+        <source src="{{ url_for('static', filename='videos/hug.mp4') }}" type="video/mp4">
+    </video>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
